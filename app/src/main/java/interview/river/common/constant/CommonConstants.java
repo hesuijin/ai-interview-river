@@ -1,5 +1,8 @@
 package interview.river.common.constant;
 
+/**
+ * @author River
+ */
 public final class CommonConstants {
 
     private CommonConstants() {

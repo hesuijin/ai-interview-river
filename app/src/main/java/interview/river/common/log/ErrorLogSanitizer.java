@@ -1,5 +1,8 @@
 package interview.river.common.log;
 
+/**
+ * @author River
+ */
 public final class ErrorLogSanitizer {
 
     private ErrorLogSanitizer() {

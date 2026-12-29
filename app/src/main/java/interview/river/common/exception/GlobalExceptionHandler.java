@@ -18,6 +18,9 @@ import org.springframework.web.multipart.MaxUploadSizeExceededException;
 import java.net.SocketTimeoutException;
 import java.util.stream.Collectors;
 
+/**
+ * @author River
+ */
 @RestControllerAdvice
 public class GlobalExceptionHandler {
 

@@ -3,6 +3,9 @@ package interview.river.common.exception;
 import lombok.AllArgsConstructor;
 import lombok.Getter;
 
+/**
+ * @author River
+ */
 @Getter
 @AllArgsConstructor
 public enum ErrorCode {

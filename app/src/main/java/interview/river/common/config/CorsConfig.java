@@ -9,6 +9,9 @@ import org.springframework.web.filter.CorsFilter;
 import java.util.Arrays;
 import java.util.List;
 
+/**
+ * @author River
+ */
 @Configuration
 public class CorsConfig {
 

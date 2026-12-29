@@ -2,6 +2,9 @@ package interview.river.common.exception;
 
 import lombok.Getter;
 
+/**
+ * @author River
+ */
 @Getter
 public class BusinessException extends RuntimeException {
 

@@ -4,6 +4,9 @@ import interview.river.common.constant.CommonConstants;
 import interview.river.common.exception.ErrorCode;
 import lombok.Getter;
 
+/**
+ * @author River
+ */
 @Getter
 public class Result<T> {
 
