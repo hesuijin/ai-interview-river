@@ -2,8 +2,12 @@
 
 [versions]
 spring-boot = "4.1.0"
+lombok = "1.18.46"
+springdoc = "3.0.2"
 
 [libraries]
+lombok = { module = "org.projectlombok:lombok", version.ref = "lombok" }
+springdoc = { module = "org.springdoc:springdoc-openapi-starter-webmvc-ui", version.ref = "springdoc" }
 
 [plugins]
 spring-boot = { id = "org.springframework.boot", version.ref = "spring-boot" }
