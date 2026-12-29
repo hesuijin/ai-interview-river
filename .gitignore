@@ -1,4 +1,14 @@
 target/
+.gradle/
+.env
+.env.*
+!.env.example
+build/
+docs/learning/
+application-local.yml
+application-local.yaml
+application-*.local.yml
+application-*.local.yaml
 !.mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/
 !**/src/test/**/target/
